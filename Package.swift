@@ -12,7 +12,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/appodeal/Appodeal-Swift-Package.git", "4.4.3"..<"5.0.0"),
-        .package(url: "https://github.com/bidmachine/BidMachinePlus-SPM.git", exact: "0.2.0"),
+        .package(url: "https://github.com/bidmachine/BidMachinePlus-SPM.git", exact: "0.2.1"),
     ],
     targets: [
         .target(
@@ -27,8 +27,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppodealBidMachinePlusAdapter",
-            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/AppodealBidMachinePlusAdapter/0.2.0.12/ba60482592d8/AppodealBidMachinePlusAdapter.xcframework.zip",
-            checksum: "ba60482592d8f489742fb1df8997516db2fb013b757031e11023b390c70bf00d"
+            url: "https://appodeal-ios.s3.us-west-1.amazonaws.com/Appodeal/SPM/AppodealBidMachinePlusAdapter/0.2.1.0/5b4817030bef/AppodealBidMachinePlusAdapter.xcframework.zip",
+            checksum: "5b4817030befdccdf89d395457c44b93bab18a0907821cc6cef81985e639586a"
         ),
 
     ]
