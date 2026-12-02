@@ -1,25 +1,24 @@
 # Appodeal BidMachine Plus Adapter — Swift Package
 
 Swift Package Manager distribution of `AppodealBidMachinePlusAdapter`.
-Version **0.2.0.12** uses BidMachine Plus **0.2.0** and requires Appodeal core
+Version **0.2.1.0** uses BidMachine Plus **0.2.1** and requires Appodeal core
 **4.4.3 or later, below 5.0.0**, and **iOS 15 or later**.
 
 ## Install both BidMachine adapters
 
-Add these packages in Xcode and choose the exact versions below:
+After publication, add these packages in Xcode and choose the exact versions below:
 
 | Repository | Exact SPM version | Product |
 | --- | --- | --- |
-| https://github.com/appodeal/Appodeal-Swift-Package-BidMachinePlus | `20012.0.0` | `AppodealBidMachinePlusAdapter` |
-| https://github.com/appodeal/Appodeal-Swift-Package-BidMachine | `3080002.0.0` | `AppodealBidMachineAdapter` |
+| https://github.com/appodeal/Appodeal-Swift-Package-BidMachinePlus | `20100.0.0` | `AppodealBidMachinePlusAdapter` |
+| https://github.com/appodeal/Appodeal-Swift-Package-BidMachine | `3080200.0.0` | `AppodealBidMachineAdapter` |
 
 Add both products to the application target. Appodeal core is a dependency of
-both packages and is resolved automatically. To reproduce the 4.4.3 release,
+both packages and is resolved automatically. To use core 4.4.3 with this combination,
 pin `https://github.com/appodeal/Appodeal-Swift-Package` to `4.4.3` as well.
 
-BidMachine Plus 0.2.0 and the direct adapter 3.8.0.2 both use BidMachine SDK
-3.8.0. A direct adapter requiring BidMachine SDK 3.8.2 cannot resolve alongside
-this version of BidMachine Plus. Keep the compatible exact versions above.
+BidMachine Plus 0.2.1 and the direct adapter 3.8.2.0 both use BidMachine SDK
+3.8.2. Keep the compatible exact versions above.
 
 Add `$(inherited) -ObjC` to the app target's **Other Linker Flags** so that the
 static adapter classes and Objective-C categories are loaded.
@@ -34,6 +33,6 @@ The AppodealSDK-iOS `adapter_spm` lane builds the XCFramework and generates
 `Package.swift`, checksums and the wrapper source. This README is copied from
 `Adapters/AppodealBidMachinePlusAdapter/README.md` in that repository.
 
-Adapter version `0.2.0.12` is encoded as tag `0020012.0.0`; SwiftPM resolves it
-as `20012.0.0`. The release is available to consumers after the package PR is
+Adapter version `0.2.1.0` is encoded as tag `0020100.0.0`; SwiftPM resolves it
+as `20100.0.0`. The release is available to consumers after the package PR is
 merged and the tag is created.
